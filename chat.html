@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chat - {name}</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<script>document.documentElement.dataset.theme=localStorage.bn_theme||"dark"</script><link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/chat.css"><link rel="stylesheet" href="/css/theme.css"><link rel="stylesheet" href="/css/premium.css"><link rel="stylesheet" href="/css/dark.css"><link rel="stylesheet" href="/css/enhance.css"></head>
+<body class="chat"><div class="orbs"><i></i><i></i><i></i></div>
+<div class="shell" id="shell">
+<aside class="nav glass" id="nav">
+ <div class="tp"><a href="/" class="brand"><span data-logo></span><b data-name>BlazeNodes AI</b></a><button class="ib" id="cl" title="Collapse sidebar">«</button></div>
+ <button class="nl new" id="new"><span class="ic">＋</span>New chat<kbd>Ctrl K</kbd></button>
+ <a class="nl" href="/"><span class="ic">⌂</span>Home</a>
+ <a class="nl" id="adm" href="/admin" style="display:none"><span class="ic">⚙</span>Admin panel</a>
+ <input class="sf" id="sf" placeholder="Search chats...">
+ <div class="sess" id="sess"></div>
+ <div class="usr"><div class="av" id="mav">U</div><div><span id="mn"></span><small id="me"></small></div><button class="ib" onclick="logout()" title="Logout">⏻</button></div>
+</aside>
+<main class="pane glass empty" id="pane">
+ <div class="tb"><button class="ib" id="op" title="Open sidebar" style="display:none">»</button><button class="ib" id="bg2" title="Menu" style="display:none">☰</button><div class="ttl" id="ttl"></div>
+  <button class="btn sm" id="ex" style="display:none">Export</button><button class="ib" id="th" onclick="toggleTheme()" title="Toggle theme"></button><a class="btn sm" href="/">Home</a><button class="btn sm" onclick="logout()">Logout</button></div>
+ <div class="stage"><div class="hl" data-logo></div><h1>What do you want to <em>know?</em></h1><p id="sp">Ask once. Compare the world's best models side by side.</p></div>
+ <div class="thread" id="thread"><div class="col" id="col"></div></div>
+ <button class="jump" id="jump" title="Jump to latest">↓</button>
+ <div class="dock"><div class="dockin">
+  <div class="comp" id="comp">
+   <div class="mpanel glass" id="mp"><div class="hd"><span>Choose models <span style="color:var(--mut);font-weight:400">(max 6)</span></span><button id="clr">Clear</button></div><input id="ms" placeholder="Search models..."><div class="list" id="ml"></div><div class="ft" id="cnt"></div></div>
+   <textarea id="q" rows="1" placeholder="Ask anything..."></textarea>
+   <div class="crow"><div class="l"><button class="mbtn" id="mb"><span class="stack" id="stk"></span><span id="mlab">Choose models</span> ▾</button><span class="chip">⚡ Compare</span></div>
+   <div class="r"><span class="kbd">Enter ↵</span><button class="send" id="send"><svg viewBox="0 0 24 24"><path d="M12 3l7 8h-4.5v10h-5V11H5z"/></svg></button></div></div>
+  </div>
+  <div class="sugs" id="sugs"></div><div class="hint">AI can make mistakes. Answers come from the models you select.</div>
+ </div></div>
+</main></div>
+<script src="/js/common.js"></script><script src="/js/chat.js"></script></body></html>

@@ -1,0 +1,8 @@
+{
+  "name": "blazenodes-ai",
+  "version": "2.0.0",
+  "description": "BlazeNodes AI - multi-model AI chat with admin panel (zero dependencies)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

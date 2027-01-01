@@ -1,0 +1,63 @@
+
+/* Light theme - Perplexity-style */
+:root{--bg:#fcfcfb;--t:#1f1e1b;--mut:#77746b;--g:#fff;--gb:#e7e5de;--y:#d99100}
+body{background:var(--bg);color:var(--t)}
+.orbs{background:#fcfcfb}.orbs i{opacity:.16}.orbs i:nth-child(2){opacity:.1}.orbs i:nth-child(3){opacity:.08}
+body.chat .orbs{display:none}
+.glass{background:#fff;border-color:var(--gb);backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:0 1px 2px rgba(20,18,10,.04),0 10px 34px rgba(20,18,10,.05)}
+nav.top.glass{background:rgba(255,255,255,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.btn{background:#fff;color:var(--t);border-color:var(--gb)}.btn:hover{background:#f3f2ed}
+.btn.pri{background:var(--grad);color:#1a1100;border:0}.btn.pri:hover{background:var(--grad)}
+input,textarea,select{background:#fff;color:var(--t);border-color:#dedbd2}
+select option{background:#fff}
+input:focus,textarea:focus,select:focus{border-color:#e0a400;box-shadow:0 0 0 3px rgba(240,170,0,.15)}
+.pill{color:#8a6100}.pill:before{background:#e8a900;box-shadow:0 0 10px #e8a900}
+.mock .q{background:#fff3cf;border-color:#f3dd9a;color:#222}
+.mock .c{background:#f7f6f2;border-color:var(--gb)}
+.bar{background:linear-gradient(90deg,#eceae3,#f7dfa0,#eceae3);background-size:200%}
+.tabs{background:#f1f0eb}
+.item{background:#f8f7f3}
+.err{color:#d23b3b}
+::-webkit-scrollbar-thumb{background:rgba(0,0,0,.14)}
+.tg{background:#d9d7cf}
+.toast{background:#1f1e1b;color:#fff;border-color:#1f1e1b}
+.disc label.o:hover,.opt:hover{background:#f3f2ed}
+/* chat */
+.shell{padding:0;gap:0}
+.nav{border-radius:0;background:#f6f5f1;border:0;border-right:1px solid var(--gb);box-shadow:none;padding:14px 12px}
+.shell.collapsed .nav{margin-left:-277px}
+.pane{border-radius:0;background:#fcfcfb;border:0;box-shadow:none}
+.pane:before{background:radial-gradient(720px circle at var(--mx) var(--my),rgba(255,190,40,.08),transparent 60%)}
+.nl{color:#34322c}.nl:hover{background:#ebeae4}.nl .ic{color:#c28a00}
+.nl.new{background:#fff;border:1px solid var(--gb);box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.nl kbd{background:#f6f5f1}
+.si{color:#4a473f}.si:hover{background:#ebeae4;color:#000}.si.on{background:#ebeae4;color:#111;font-weight:500}
+.ib:hover{background:#ebeae4;color:#111}
+.usr{background:#fff;border-color:var(--gb)}
+.tb .ttl{color:#33312b}
+.stage h1{color:#1f1e1b}
+.stage .hl .logo{box-shadow:0 8px 40px rgba(255,170,0,.4)}
+.dock{background:linear-gradient(rgba(252,252,251,0),#fcfcfb 55%)}
+.comp{background:#fff;border-color:#e3e1da;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:0 2px 6px rgba(20,18,10,.05),0 18px 50px rgba(20,18,10,.07)}
+.comp:focus-within{box-shadow:0 2px 6px rgba(20,18,10,.05),0 20px 60px rgba(240,160,0,.16)}
+.chip{color:#8a6100;background:#fff6dc;border-color:#f3dd9a}
+.send{background:#1f1e1b;box-shadow:none;border-radius:50%}.send:hover{background:#000}.send svg{fill:#fff}
+.mbtn{background:#f6f5f1;border-color:var(--gb);color:#33312b}.mbtn:hover{border-color:#d4a300}
+.stack .av{border-color:#fff}
+.mpanel{background:#fff;box-shadow:0 24px 70px rgba(20,18,10,.16)}
+.mo:hover{background:#f4f3ee}.mo.on{background:#fff7dd}.mo .tgl{background:#d9d7cf}.mo.on .tgl{background:var(--grad)}
+.sg{color:#4a473f}.sg:hover{background:#f1f0ea;color:#000;border-color:var(--gb)}
+.qb{background:#f0efea;border:0;box-shadow:none;color:#1f1e1b}
+.tm{background:#fff;color:#6b685f}.tm:hover{color:#111;border-color:#cfcdc4}
+.tm.on{background:#1f1e1b;color:#fff;box-shadow:none;border-color:#1f1e1b}
+.ac{background:#fff;border-color:var(--gb)}.ac:hover{border-color:#e6c766}
+.ac .body{color:#24221e;font-family:'Newsreader',Georgia,serif;font-size:17px;line-height:1.7}
+.ac .body h2,.ac .body h3,.ac .body h4{color:#111}
+.ac .body code{background:#f6f1df;color:#7a5a00}
+.ac .body pre{background:#f6f5f1}.ac .body pre code{color:#222;background:none}
+.ac .body.er{color:#c0392b}
+.ac .h small{color:#1f9d55}.ac .h small:before{background:#1f9d55;box-shadow:none}
+.ac .h small.bad{color:#d23b3b}.ac .h small.bad:before{background:#d23b3b}
+.acts{border-top-color:#eceae3}.acts button:hover{background:#f1f0ea;color:#8a6100}
+.ac code,.ac pre{font-family:ui-monospace,Menlo,Consolas,monospace}
+@media(max-width:860px){.nav{background:#f6f5f1;box-shadow:0 20px 60px rgba(0,0,0,.2)}.shell{padding:0}}
